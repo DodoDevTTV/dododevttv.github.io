@@ -1,0 +1,9 @@
+body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:#111;color:#e8e8e8;line-height:1.6}
+main{max-width:760px;margin:0 auto;padding:48px 22px}
+h1{font-size:34px;margin:0 0 6px}
+h2{font-size:21px;margin-top:34px}
+a{color:#ff4d6d}
+.sub{color:#9a9a9a;margin:0 0 28px}
+nav{display:flex;gap:18px;margin-bottom:34px;font-weight:600}
+.logo{display:inline-block;background:#e4002b;color:#fff;font-weight:900;padding:6px 14px;border-radius:8px;letter-spacing:1px}
+footer{margin-top:48px;color:#777;font-size:14px}
